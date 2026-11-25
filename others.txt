@@ -2378,6 +2378,7 @@ https://git.gra.phite.ro/alantang/itv/raw/branch/main/tv.m3u,#genre#
 https://live.hacks.tools/iptv/languages/zho.m3u,#genre#
 AnhuiTV,https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 BeijingSatelliteTVHD,http://go.bkpcp.top/mg/bjws
+CCTV4Europe,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 ChannelU,https://cdn.qd.je/163189/chu
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 HarbinMovieChannel,https://stream.hrbtv.net/yspd/playlist.m3u8
@@ -2538,7 +2539,7 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
-cctv-1[geo-blocked],https://stream1.freetv.fun/aca593418a5d387996e89adf3a0452856e5623d7759d2ff35078a7e3968f47e8.m3u8
+cctv-1,https://stream1.freetv.fun/aca593418a5d387996e89adf3a0452856e5623d7759d2ff35078a7e3968f47e8.m3u8
 etvplus,https://stream1.freetv.fun/5b362aebd855060e561d01e79dc94046ca7229ba663b13080aeeb5410bbbdcef.m3u8
 翡翠,https://stream1.freetv.fun/b6805e649e0c7b8193b4fd6d6b407675b3254a0eca4b30ef8ed033b5202b285e.m3u8
 
@@ -2565,20 +2566,25 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 刘德华电影,https://live.metshop.top/huya/11342424
 南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 周星驰电影,https://live.metshop.top/huya/11342412
+成龙电影,https://live.metshop.top/huya/11342386
+末日电影合集,https://live.metshop.top/yy/1354889019
 李连杰电影,https://live.metshop.top/huya/11342390
 林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
 沈腾电影,https://live.metshop.top/huya/11601968
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 鉴证实录,https://live.metshop.top/huya/23903183
+哆啦A梦,https://live.metshop.top/huya/11601963
+喜羊羊与灰太狼,https://live.metshop.top/huya/23865080
 云南娱乐,https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
 云南都市,https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
 武进生活,http://live.wjyanghu.com/live/CH2.m3u8
-西安新闻,http://112.46.105.20:8009/hls/28/index.m3u8
+陕西秦腔,http://112.46.105.20:8009/hls/22/index.m3u8
 玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
+谈判专家,https://live.metshop.top/yy/1382735560
 
 
 https://jihulab.com/-/snippets/5265/raw/main/.txt,#genre#
