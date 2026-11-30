@@ -2635,7 +2635,6 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
-cctv-1hd,https://stream1.freetv.fun/6c3b43596fc8eae3b3f486d5414e64c7bf7d8e41baf05fb90fd07c5378237760.m3u8
 cctv1综合,https://stream1.freetv.fun/1fb3f86be0eebb643de89f0b93f912bf1b2c513819c63050a91cf9cdfe4ab196.ctv
 cctv1综合,https://stream1.freetv.fun/5ea694dedf81eabc3a9363cac99632afadb3d416016b833315847e5d1ee5dd3e.ctv
 tvbplus,https://stream1.freetv.fun/dec5e1d162ddc4e733fb714c2c8795323ccf94261596cffe7ee65f0034986c70.ctv
@@ -2671,7 +2670,8 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 句容生活,http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-武进生活,http://live.wjyanghu.com/live/CH2.m3u8
+长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
+陕西银龄,http://112.46.105.20:8009/hls/20/index.m3u8
 玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 
@@ -2794,6 +2794,7 @@ https://gh.tryxd.cn/https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/m
 
 
 https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
+YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
@@ -2807,6 +2808,7 @@ NewK-POP,https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&
 RealLifeNetwork,https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
 Reelz,https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 SportsFirstTV,https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+WOXTV,https://www.woxtv.net/senal/woxtv.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
