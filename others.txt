@@ -2465,13 +2465,18 @@ http://xn--elt51t.azip.dpdns.org:5008/?type=txt,#genre#
 https://git.gra.phite.ro/alantang/itv/raw/branch/main/tv.m3u,#genre#
 https://live.hacks.tools/iptv/languages/zho.m3u,#genre#
 BeijingSatelliteTVHD,http://go.bkpcp.top/mg/bjws
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 ChuxiongNewsChannel[Not24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 DongguanComprehensiveNewsChannel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+FujianChildren'sChannel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+FujianStraitsTV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 GuangzhouTV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 HarbinMovieChannel,https://stream.hrbtv.net/yspd/playlist.m3u8
+HunanEntertainmentChannel,http://192.151.150.154/live/hnyl.m3u8
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
 LanzhouComprehensiveNewsChannel,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+XiamenStarTVChina,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 YanbianCineseComprehensiveChannel[Not24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 YichangSanxiaGeneralChannel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 
@@ -2633,17 +2638,11 @@ https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
 cctv-12社会与法[geo-blocked],https://stream1.freetv.fun/8fec588fa09e356552f56f5e64a875f44c72f6ef785b0d2b4bbd6527f64e804e.ctv
-cctv-1hd[geo-blocked],https://stream1.freetv.fun/d61aa6b7302b43c9b1a30ebe8f085d7e892f6982c299c9f0d4e6eceec35396e2.m3u8
-cctv-4k超[geo-blocked],https://stream1.freetv.fun/2e338d7416c3646f38a085799295f137668d96a80a4393b71f1b82735ebdc7e8.m3u8
+cctv-1hd,https://stream1.freetv.fun/d61aa6b7302b43c9b1a30ebe8f085d7e892f6982c299c9f0d4e6eceec35396e2.m3u8
+cctv-4k超,https://stream1.freetv.fun/2e338d7416c3646f38a085799295f137668d96a80a4393b71f1b82735ebdc7e8.m3u8
 cctv1[geo-blocked],https://stream1.freetv.fun/1e233c3fa02ad66a59876f9f9d5500a9b99b490836014ad39c51e69a17b3c563.m3u8
 cctv1综合,https://stream1.freetv.fun/5018fc141cbd5d5263b2a854286af87c88b69a2a2ba6919ac4e42d6188a5bc81.ctv
-j2,https://stream1.freetv.fun/cf3bcd73c4ef6881e6eb79cd5b16faf77036e760f510ac611e31b164124e1bf9.ctv
-东森电影ettvmovie,https://stream1.freetv.fun/6f48f6a5a518c5d0a869fd14b2b2b6845eef917728ffad1a93e24b999ebcdc37.ctv
 now新闻,https://stream1.freetv.fun/20616f66b86683e10fd7ea8e601cf70ac08ba2a8b3c17241fcf398fcdec43753.m3u8
-viutv1,https://stream1.freetv.fun/1ca5dc05423bd1548fbba93ae6ad400b327ec9583b68b4abc8cb73bbf983dbd6.ctv
-无线财经资讯,https://stream1.freetv.fun/45af78a5722907f267b194b96193da8dc419c3e2966a844405603283a226e6a5.ctv
-翡翠,https://stream1.freetv.fun/8a31735d012894cb8c275ebf1a898a3bb42f7201dd54d6d1201d724877fd9c19.ctv
-翡翠台,https://stream1.freetv.fun/15517b1978362f19e0f8b5ee5f23978257e63e3da04e40f1961dd457a75d48a6.ctv
 
 
 https://gh.tryxd.cn/https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt,#genre#
@@ -2674,8 +2673,8 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 鉴证实录,https://live.metshop.top/huya/23903183
 句容影院,http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+武进生活,http://live.wjyanghu.com/live/CH2.m3u8
 福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 福建旅游,https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
@@ -2799,9 +2798,6 @@ https://gh.tryxd.cn/https://raw.githubusercontent.com/yuanzl77/IPTV/refs/heads/m
 
 
 https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
-FujianChildren'sChannel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-FujianStraitsTV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-XiamenStarTVChina,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
@@ -2822,14 +2818,18 @@ AdultSwimTheEricAndreShow[Not24/7;Geo-blocked],https://adultswim-vodlive.cdn.tur
 AdultSwimTheVentureBros[Geo-blocked],https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
 AdultSwimYourPrettyFaceIsGoingToHell[Geo-blocked],https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+BotflixKids,https://hls.botflix.tv/kids/index.m3u8
+BotflixNewsNetwork,https://hls.botflix.tv/bnn/index.m3u8
 CartoonNetwork(UnitedStates)HDEast[Not24/7;Geo-blocked],https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 Circle,https://circle-roku.amagi.tv/playlist.m3u8
 ComedyCentral(UnitedStates),http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 DiscoveryChannel(UnitedStates),http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 F1Channel,https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 FreeStuff(576p)[Not24/7],https://31u.duckdns.org/hls/stream.m3u8
+PleasantProgramming,https://hls.botflix.tv/pleasant-programming/index.m3u8
 RaheNejatTV,https://hls.rahenejat.live/hls/stream.m3u8
 TVSFamilyChannel(360p),https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
+VH010,https://hls.botflix.tv/vh010/index.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
