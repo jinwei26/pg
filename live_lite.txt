@@ -1,5 +1,5 @@
 更新时间,#genre#
-20261209 12:35,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
+20261210 16:45,https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001
 
 
 央视频道,#genre#
@@ -212,6 +212,7 @@ CCTV12,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ
 CCTV12,http://8.138.7.223/tv/mgitv.php?id=63
 CCTV12,http://8.138.7.223/tv/mgitv.php?id=65
 CCTV12,https://live.goodiptv.club/api/bestv.php?id=cctv12hd8m/8000000
+CCTV12,http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,http://8.134.101.151/cctvnews.php?id=cctv12
 CCTV12,http://8.134.101.151/cctv12
 CCTV12,http://8.134.101.151/cctv12-m
