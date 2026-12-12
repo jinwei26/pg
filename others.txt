@@ -2967,7 +2967,9 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
-vtvplus,https://stream1.freetv.fun/40cd1a4bac8bee20a45ff3ed63737979227090f0db2486eb693b04c7dca6e4d0.m3u8
+discoverykids,https://stream1.freetv.fun/bb7f1ff370bc4f3fedd17c6a6745f85c3ff4d805f979f661e5e3f5631e8e0bd7.m3u8
+prime,https://stream1.freetv.fun/e6a2e56b74d1d5290d8219e1973f4b7b0bf1e85e98130a210eade1ede67360ef.m3u8
+prime,https://stream1.freetv.fun/1c11185599447b07797934e6323f5ed6cea551e71803978de70464f6161fb263.m3u8
 
 
 https://gh.tryxd.cn/https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt,#genre#
@@ -2999,12 +3001,13 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 李连杰电影,https://live.metshop.top/huya/11342390
 林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
-沈腾电影,https://live.metshop.top/huya/11601968
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影蜘蛛侠,http://live.metshop.top/huya/21059599?cdn=alicdn
 谍战电影,https://live.metshop.top/huya/21059585
 金庸武侠,https://live.metshop.top/huya/11342435
+延边2,http://stream5.jlntv.cn/wq/playlist.m3u8
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
+武进新闻,https://live.wjyanghu.com/live/CH1.m3u8
 玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
 
@@ -3132,7 +3135,9 @@ https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 30ATheBeachShow,https://30a-tv.com/beachy.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+CineLatino,http://168.196.127.137:6001/play/a08o/index.m3u8
 FaithTV,https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
+FightNetwork,https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
 MaxcineFamily,https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 MaxcineKids,https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 TBNArmenia,https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
