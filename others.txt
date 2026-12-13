@@ -2968,6 +2968,7 @@ https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
 discoverykids,https://stream1.freetv.fun/bb7f1ff370bc4f3fedd17c6a6745f85c3ff4d805f979f661e5e3f5631e8e0bd7.m3u8
+viutv6,https://stream1.freetv.fun/58308d3efe948ca023979d53cd3eca88426f7237f37231bb3a5bff8a1ccfd6ec.m3u8
 prime,https://stream1.freetv.fun/e6a2e56b74d1d5290d8219e1973f4b7b0bf1e85e98130a210eade1ede67360ef.m3u8
 prime,https://stream1.freetv.fun/1c11185599447b07797934e6323f5ed6cea551e71803978de70464f6161fb263.m3u8
 
@@ -2995,11 +2996,9 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 创世纪,https://live.metshop.top/huya/29465852
 周星驰电影,https://live.metshop.top/huya/11342412
 强森电影,https://live.metshop.top/huya/21059581
-成龙电影,https://live.metshop.top/huya/11342386
 战争电影,https://live.metshop.top/huya/21059574
 末日电影合集,https://live.metshop.top/yy/1354889019
 李连杰电影,https://live.metshop.top/huya/11342390
-林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影蜘蛛侠,http://live.metshop.top/huya/21059599?cdn=alicdn
@@ -3134,6 +3133,8 @@ https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 30ATheBeachShow,https://30a-tv.com/beachy.m3u8
+60DaysInbyA&E,https://jmp2.uk/stvp-USBD42000073E
+AlkalemaTV,https://ca1.buximedia.com/coa/alkalema/index.m3u8
 AmericanHorrors,http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 CineLatino,http://168.196.127.137:6001/play/a08o/index.m3u8
 FaithTV,https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
@@ -3142,6 +3143,7 @@ MaxcineFamily,https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 MaxcineKids,https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 TBNArmenia,https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 TotallyTurtles,https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
+UncionTV(UnitedStates),https://edge.enhdtv.com/unciontv/index.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
