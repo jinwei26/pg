@@ -2968,7 +2968,6 @@ https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
 discoverykids,https://stream1.freetv.fun/bb7f1ff370bc4f3fedd17c6a6745f85c3ff4d805f979f661e5e3f5631e8e0bd7.m3u8
-now新闻,https://stream1.freetv.fun/60ac4015a508533f429e33b5d560c3f5b07a3f99a362214308f832a4f5bc138b.ctv
 rthk31,https://stream1.freetv.fun/bcd3e759b0c9f8807280e9cb8fc50c6919ffad577b1d5d21f392f601d93301bc.ctv
 prime,https://stream1.freetv.fun/e6a2e56b74d1d5290d8219e1973f4b7b0bf1e85e98130a210eade1ede67360ef.m3u8
 prime,https://stream1.freetv.fun/1c11185599447b07797934e6323f5ed6cea551e71803978de70464f6161fb263.m3u8
@@ -3003,6 +3002,7 @@ https://live.zhoujie218.top/tv/iptv4.txt,#genre#
 李连杰电影,https://live.metshop.top/huya/11342390
 林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
+沈腾电影,https://live.metshop.top/huya/11601968
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 电影蜘蛛侠,http://live.metshop.top/huya/21059599?cdn=alicdn
 谍战电影,https://live.metshop.top/huya/21059585
@@ -3144,6 +3144,7 @@ FaithTV,https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smi
 FightNetwork,https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
 MaxcineFamily,https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 MaxcineKids,https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+SmurfTV,https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 TBNArmenia,https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 TotallyTurtles,https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8
 UncionTV(UnitedStates),https://edge.enhdtv.com/unciontv/index.m3u8
@@ -3287,8 +3288,6 @@ https://gh.tryxd.cn/https://raw.githubusercontent.com/MemoryCollection/IPTV/refs
 
 
 https://iptv.b2og.com/txt/fmml_ipv6.txt,#genre#
-
-
 https://m3u.ibert.me/txt/fmml_dv6.txt,#genre#
 https://m3u.ibert.me/txt/o_cn.txt,#genre#
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
