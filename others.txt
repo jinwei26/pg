@@ -2815,10 +2815,12 @@ https://git.gra.phite.ro/alantang/itv/raw/branch/main/tv.m3u,#genre#
 https://live.hacks.tools/iptv/languages/zho.m3u,#genre#
 AngelTVChinese,https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 BeijingSatelliteTVHD,http://go.bkpcp.top/mg/bjws
+BRTVKakuChildrensChannel,http://221.120.140.115:8000/play/a01f
 CCTV13HD,http://go.bkpcp.top/mg/cctv13
 CTS,rtmp://59.124.75.138:1935/sat/tv111
 HarbinMovieChannel,https://stream.hrbtv.net/yspd/playlist.m3u8
 KIX,https://freem3u.xyz/api/live/play.m3u8?vid=9901
+LoveNature,https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 
 
 https://live.iptv-free.com/iptv/languages/zho.m3u,#genre#
@@ -3014,6 +3016,7 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 刘德华电影,https://live.metshop.top/huya/11342424
 南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+周星驰电影,https://live.metshop.top/huya/11342412
 成龙电影,https://live.metshop.top/huya/11342386
 扫黄先锋,https://live.metshop.top/huya/29465855
 末日电影合集,https://live.metshop.top/yy/1354889019
@@ -3157,7 +3160,11 @@ https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
 
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
+BritBoxMysteries,https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 CBSKOLD-TV[Geo-blocked],https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
+ColdCaseFiles[Geo-blocked],https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+DogtheBountyHunter,https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
+EbonyTVbyLionsgate[Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 HarvestUSA(576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
 TVSDriveInMovie(360p),https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 UniMasMountain,http://168.228.44.241:9997/play/a09e/index.m3u8
