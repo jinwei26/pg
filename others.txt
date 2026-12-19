@@ -3163,11 +3163,16 @@ https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 BritBoxMysteries,https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
 CBSKOLD-TV[Geo-blocked],https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
 ColdCaseFiles[Geo-blocked],https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+DaystarTVEspanol,https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 DogtheBountyHunter,https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
 EbonyTVbyLionsgate[Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+F1Channel[Geo-blocked],https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 HarvestUSA(576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
+NationalGeographicWild(UnitedStates),http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+PBSKCET,https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 TVSDriveInMovie(360p),https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 UniMasMountain,http://168.228.44.241:9997/play/a09e/index.m3u8
+WorldChannelKOCE-TV,https://world.lls.pbs.org/index_720p.m3u8
 
 
 https://iptv-org.github.io/iptv/countries/tw.m3u,#genre#
