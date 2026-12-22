@@ -2992,6 +2992,7 @@ https://live.hacks.tools/tv/ipv4/categories/卫视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/央视频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/地方频道.m3u,#genre#
 https://live.hacks.tools/tv/ipv4/categories/hong_kong.m3u,#genre#
+themoviechannel,https://stream1.freetv.fun/ef14d44436684deaf56ed5c8f9831e037d4c0663bb5799e2ed677681e1a6008c.m3u8
 
 
 https://gh.tryxd.cn/https://raw.githubusercontent.com/qingtingjjjjjjj/iptv-auto-update/main/my.txt,#genre#
@@ -3034,6 +3035,7 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 CGTN纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 玛纳斯,http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
@@ -3162,33 +3164,59 @@ https://iptv-org.github.io/iptv/languages/zho.m3u,#genre#
 
 https://iptv-org.github.io/iptv/countries/us.m3u,#genre#
 ACCNetwork,http://23.237.104.106:8080/USA_ACCN/index.m3u8
+AmericanHeroesChannel,http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
 BBCAmerica,http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+BET(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
 BritBoxMysteries,https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8
+CartoonNetwork(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
 CBSKOLD-TV[Geo-blocked],https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
 ColdCaseFiles[Geo-blocked],https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
 DaystarTVEspanol,https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
 DiscoveryScience(UnitedStates),http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
-DisneyChannel(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
-DisneyJunior(UnitedStates)[Not24/7],https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
-DisneyXD(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+DisneyChannel(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+DisneyJunior(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+DisneyXD(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 DogtheBountyHunter,https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
 EbonyTVbyLionsgate[Geo-blocked],https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
-ESPN(UnitedStates)[Geo-blocked],http://212.5.144.156:8080/espn/index.m3u8
+ESPN2,http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+ESPN(UnitedStates),http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 ESPNDeportes,http://168.228.194.242:48002/play/a0of/index.m3u8
+ESPNU,http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 F1Channel[Geo-blocked],https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+FanDuelTV,http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
+Fox,http://23.237.104.27:8080/USA_FOX/index.m3u8
+FoxSports2,http://23.237.104.27:8080/USA_FS1/index.m3u8
+Freeform,http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 FX(UnitedStates),http://23.237.104.27:8080/USA_FX/index.m3u8
+FXX,http://23.237.104.27:8080/USA_FXX/index.m3u8
+HallmarkChannel,http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 HarvestUSA(576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
+HBOComedy,http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+JoelOsteenNetwork,https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 Laff(576p),https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
+LifetimeMovies,http://23.237.104.27:8080/USA_LMN/index.m3u8
 NationalGeographicWild(UnitedStates),http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
-Nickelodeon(UnitedStates),http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+NESN,http://23.237.104.106:8080/USA_NESN/index.m3u8
+NFLNetwork,http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+NickJr.(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
+OxygenTrueCrime,http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 PBSKCET,https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+Reelz,http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
 RTenEspanol,http://168.196.127.137:6001/play/a0a9/index.m3u8
+Showtime2,http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+ShowtimeShowcase,http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 STARRADIOSHOWTV,https://novacasthd.com/hls/straradioshowtv/index.m3u8
 Starz,http://23.237.104.27:8080/USA_STARZ/index.m3u8
-TCM(UnitedStates),http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+StarzEdge,http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+StarzEncore,http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
+SundanceTV[Not24/7],http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
+TCM(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+TheMovieChannel,http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
+TLC(UnitedStates),http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
 TVSDriveInMovie(360p),https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 UniMasMountain,http://168.228.44.241:9997/play/a09e/index.m3u8
 Willow,https://tvsen5.aynaott.com/willowhd/index.m3u8
+WillowSports,https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 WorldChannelKOCE-TV,https://world.lls.pbs.org/index_720p.m3u8
 
 
@@ -3232,6 +3260,7 @@ https://a90120.serv00.net/anbox/p3plink.txt,#genre#
 http://175.178.251.183:6689/live.txt,#genre#
 https://7337.kstore.space/twkj/tvzb.txt,#genre#
 http://8.138.7.223/live.txt,#genre#
+疯狂碰友节,http://8.138.7.223/add.mp4
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 山东教育卫视,http://8.134.101.151/sdetv
